@@ -1,0 +1,35 @@
+name: flutter_auth_app_upgraded
+description: Flutter EduApp — Assignment 3 (Offline Support & State Management)
+
+publish_to: 'none'
+version: 1.0.0+3
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # State Management
+  provider: ^6.1.2
+  # Local Storage (Offline Cache)
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  # Network connectivity check
+  connectivity_plus: ^6.0.3
+  # Session persistence (used by AuthController)
+  shared_preferences: ^2.2.2
+  # HTTP
+  http: ^1.2.1
+  # Icons
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.9
+
+flutter:
+  uses-material-design: true
